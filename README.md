@@ -1,0 +1,2 @@
+# STATISTICAL-ANALYSIS-OF-ROAD-ACCIDENTS-IN-INDIA-TRENDS-SEVERITY-CONTRIBUTING-FACTORS-AND-FORECASTING
+This project analyzes road accidents in India (2005–2023) focusing on lighting conditions. Using data from the Ministry of Road Transport and Highways, it applies statistical models in R to study trends and impact. Results show daylight has more accidents, while dark conditions increase fatality risk.
